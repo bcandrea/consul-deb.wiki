@@ -7,6 +7,7 @@ The tasks described below are only needed when changing the code to support a ne
 A new release can be imported to the upstream branch and merged into the Debian package development branch with the
 following commands:
 
+    $ git remote add upstream git@github.com:hashicorp/consul.git
     $ git fetch upstream master:upstream
     $ git checkout debian
     $ git merge vx.y.z
