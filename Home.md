@@ -11,9 +11,11 @@ following commands:
     $ git fetch upstream master:upstream
     $ git checkout debian
     $ git merge vx.y.z
-    $ git commit -am "New upstream release"
 
 where `x.y.z` is the new release to package.
+After the commit, edit `debian/changelog` with the new release/platform to build. Then commit with
+
+    $ git commit -am "New upstream release"
 
 ### Testing the package build
 
